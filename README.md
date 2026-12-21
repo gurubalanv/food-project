@@ -4,7 +4,7 @@
 
 A one-page website for a restaurant, built to practise responsive layout with Bootstrap.
 
-**[View the live demo](https://teejayguru.github.io/food-project/)**
+**[View the live demo](https://gurubalanv.github.io/food-project/)**
 
 ## Sections
 
